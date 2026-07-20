@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>pfiff@macos ~ %</title>
+  <meta name="description" content="pfiff's bio site — a macOS style terminal. Type /help to get started." />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon/favicon-16x16.png" />
+  <link rel="shortcut icon" href="favicon/favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="terminal" id="terminal">
+    <header class="terminal-titlebar">
+      <div class="traffic-lights">
+        <span class="light red" title="close"></span>
+        <span class="light yellow" title="minimize"></span>
+        <span class="light green" title="zoom"></span>
+      </div>
+      <div class="titlebar-text" id="titlebar-text">pfiff@browser — zsh — 80×24</div>
+    </header>
+
+    <section class="terminal-body" id="terminal-body">
+      <div id="output"></div>
+      <form class="input-line" id="cmd-form">
+        <span class="prompt">pfiff@macbook <span class="prompt-path">~</span> %</span>
+        <div class="input-wrap">
+          <input
+            type="text"
+            id="cmd-input"
+            autocomplete="off"
+            autocapitalize="off"
+            autocorrect="off"
+            spellcheck="false"
+            enterkeyhint="go"
+            aria-label="Terminal command input"
+            autofocus
+          />
+          <div class="ghost" id="ghost" aria-hidden="true"></div>
+        </div>
+      </form>
+    </section>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
